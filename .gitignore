@@ -1,0 +1,6 @@
+venv/
+vector_store/
+.env
+__pycache__/
+*.pyc
+.vscode/
